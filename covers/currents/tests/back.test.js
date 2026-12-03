@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { backRowCenter, backTrackAt } from "../src/back.js";
 
 // Filas como las exporta Blender: v = top - k * step, u en [-half, half] (visto desde detrás)

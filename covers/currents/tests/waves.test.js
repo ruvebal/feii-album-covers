@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { TRAIL_POINTS, addTrailPoint, waveUniforms } from "../src/waves.js";
 
 test("el rastro del puntero guarda puntos separados y recicla los más antiguos", () => {

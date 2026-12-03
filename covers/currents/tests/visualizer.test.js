@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { stripePoints } from "../src/visualizer.js";
 
 test("en silencio las rayas del visualizador son rectas y con música ondulan", () => {

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { createBackdrop } from "../src/backdrop.js";
 
 test("el fondo va detrás de todo y reacciona a la música con suavidad", () => {

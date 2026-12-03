@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { createPlayer } from "../src/player.js";
 import { TRACKS, seconds, formatTime } from "../src/tracks.js";
 

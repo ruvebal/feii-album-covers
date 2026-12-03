@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { createIdle, IDLE_DELAY } from "../src/idle.js";
 
 const run = (idle, seconds) => {
